@@ -4,11 +4,13 @@ from pydantic import BaseModel
 
 app = FastAPI()
 
+# using BaseModel from pydantic to make a class for what the requests will be composed of
 class Item(BaseModel):
     name: str
     price: float
     is_offer: Union[bool, None] = None
 
+# simple root read
 @app.get("/")
 def read_root():
     return {"Hello": "World"}
