@@ -4,6 +4,7 @@
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/Sandwich Maker/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/SandwichMaker/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/FastAPI_MySQL_Pt1/.venv" />
     </content>
     <orderEntry type="jdk" jdkName="~/.local/share/virtualenvs/Assignments-0BsOuPp_" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
